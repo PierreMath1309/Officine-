@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8CCB55"/>
+      <stop offset="0.55" stop-color="#3F8F33"/>
+      <stop offset="1" stop-color="#21602A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.28" cy="0.18" r="0.85">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cross" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBF8F0"/>
+      <stop offset="1" stop-color="#E9E2CF"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E6CF94"/>
+      <stop offset="1" stop-color="#B8964F"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <rect width="1024" height="1024" fill="url(#glow)"/>
+  <!-- Croix d'officine -->
+  <path d="M432 220 h160 a40 40 0 0 1 40 40 v132 h132 a40 40 0 0 1 40 40 v160 a40 40 0 0 1 -40 40 h-132 v132 a40 40 0 0 1 -40 40 h-160 a40 40 0 0 1 -40 -40 v-132 h-132 a40 40 0 0 1 -40 -40 v-160 a40 40 0 0 1 40 -40 h132 v-132 a40 40 0 0 1 40 -40z" fill="url(#cross)"/>
+  <!-- Tracé de tournée -->
+  <path d="M300 640 C 420 640, 430 520, 512 512 S 610 390, 724 384" fill="none" stroke="#3F8F33" stroke-width="30" stroke-linecap="round" stroke-dasharray="1 58"/>
+  <circle cx="300" cy="640" r="34" fill="#FBF8F0" stroke="#3F8F33" stroke-width="18"/>
+  <circle cx="724" cy="384" r="44" fill="url(#gold)" stroke="#3F8F33" stroke-width="12"/>
+</svg>
